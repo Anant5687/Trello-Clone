@@ -1,14 +1,16 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
   -webkit-font-smoothing: antialiased;
+  background: linear-gradient(
+    79.47deg,
+    var(--ds-background-discovery-bold, #6e5dc6) 25.62%,
+    var(--ds-text-selected, #0c66e4) 99.57%
+  );
   -moz-osx-font-smoothing: grayscale;
+  padding: 8px;
 }
 
 code {
